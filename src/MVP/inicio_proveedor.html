@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Proveedor</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="/style.css">
+    <script src="/Rutas/usuarioRouter.js" defer></script>
+    <script src="/MVVM/inicio_proveedor.js" defer></script>
+</head>
+<body class="login-body">
+
+    <div class="login-card panel-card">
+        <div class="panel-header">
+            <div class="icon-circle">
+                <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <h2 class="login-title">Panel de Proveedor</h2>
+            <p class="login-subtitle">¿Qué deseas hacer hoy?</p>
+        </div>
+
+        <div class="menu-grid">
+            
+            <a href="/MVP/perfil.html" class="menu-item">
+                <div class="menu-icon">
+                    <i class="fa-regular fa-id-card"></i>
+                </div>
+                <div class="menu-text">
+                    <h3>Mi Perfil</h3>
+                    <p>Ver o editar datos</p>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+
+            <a href="/MVP/crear_servicio.html" class="menu-item highlight">
+                <div class="menu-icon">
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+                <div class="menu-text">
+                    <h3>Crear Servicio</h3>
+                    <p>Publicar nuevo trabajo</p>
+                </div>
+                <i class="fa-solid fa-chevron-right arrow"></i>
+            </a>
+
+             <a href="#" class="menu-item logout">
+                <div class="menu-icon">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                </div>
+                <div class="menu-text">
+                    <h3>Cerrar Sesión</h3>
+                </div>
+            </a>
+
+        </div>
+    </div>
+
+</body>
+</html>

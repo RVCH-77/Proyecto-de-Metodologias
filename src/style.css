@@ -1,0 +1,669 @@
+/* --- RESET Y FUENTES --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif; 
+}
+
+/* --- FONDO CON DEGRADADO ELEGANTE --- */
+body.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* Fondo degradado combinando morado con azul oscuro */
+    background: linear-gradient(135deg, #2c0e42 0%, #6a1b9a 100%);
+    overflow: hidden; /* Para que los circulos de fondo no estiren la pagina */
+    position: relative;
+}
+
+/* --- EFECTO DE FONDO (Circulo decorativo) --- */
+.circle-bg {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: linear-gradient(45deg, #9c27b0, #e040fb);
+    border-radius: 50%;
+    top: -50px;
+    right: -50px;
+    opacity: 0.2; /* Muy sutil */
+    z-index: 0;
+}
+
+/* --- TARJETA PRINCIPAL --- */
+.login-card {
+    background-color: rgba(255, 255, 255, 0.95); /* Blanco casi puro */
+    width: 100%;
+    max-width: 380px;
+    padding: 45px 35px;
+    border-radius: 24px; /* Bordes */
+    /* Sombra difuminada */
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2); 
+    position: relative;
+    z-index: 10;
+}
+
+/* --- TIPOGRAFÍA --- */
+.text-center { text-align: center; }
+
+.login-title {
+    color: #333;
+    font-weight: 600;
+    font-size: 22px;
+    margin-bottom: 5px;
+    line-height: 1.2;
+}
+
+.login-title span {
+    color: #6a1b9a; 
+    font-weight: 700;
+}
+
+.login-subtitle {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+/* --- LOGO ANIMADO --- */
+.logo-skillconnect {
+    width: 90px;
+    display: block;
+    margin: 0 auto 15px auto;
+    animation: latidoSkill 4s ease-in-out infinite;
+}
+
+/* --- INPUTS MODERNOS --- */
+.input-group { margin-bottom: 20px; }
+
+label {
+    display: block;
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 8px;
+    font-weight: 500;
+    padding-left: 5px;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 14px 16px;
+    /* Fondo gris muy claro en lugar de borde */
+    background-color: #f4f6f9; 
+    border: 2px solid transparent;
+    border-radius: 12px;
+    font-size: 14px;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+/* Efecto al escribir */
+input:focus {
+    background-color: #fff;
+    border-color: #6a1b9a;
+    box-shadow: 0 5px 15px rgba(106, 27, 154, 0.1);
+    outline: none;
+}
+
+/* --- BOTÓN PRINCIPAL --- */
+.btn-login {
+    width: 100%;
+    padding: 14px;
+    /* Degradado en el botón */
+    background: linear-gradient(90deg, #6a1b9a 0%, #8e24aa 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    letter-spacing: 0.5px;
+}
+
+.btn-login:hover {
+    transform: translateY(-2px); /* Se levanta un poco */
+    box-shadow: 0 10px 20px rgba(106, 27, 154, 0.3);
+}
+
+.btn-login:active {
+    transform: translateY(0);
+}
+
+/* --- FOOTER / ENLACES --- */
+.footer-section {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #666;
+}
+
+.register-link {
+    color: #6a1b9a;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 5px;
+    position: relative;
+}
+
+.register-link::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: -2px;
+    left: 0;
+    background-color: #6a1b9a;
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.register-link:hover::after {
+    transform: scaleX(1);
+}
+
+.error-msg {
+    color: #e53935;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 15px;
+    min-height: 18px;
+}
+
+/* --- ANIMACIÓN (Mantenemos la tuya) --- */
+@keyframes latidoSkill {
+    0% { transform: scale(1); filter: drop-shadow(0 0 0 rgba(106, 27, 154, 0)); }
+    50% { transform: scale(1.08); filter: drop-shadow(0 0 15px rgba(106, 27, 154, 0.5)); }
+    100% { transform: scale(1); filter: drop-shadow(0 0 0 rgba(106, 27, 154, 0)); }
+}
+
+
+/* --- ESTILOS ESPECÍFICOS DEL PANEL --- */
+
+/* Ajuste para que la tarjeta sea un poco más ancha en el menú */
+.panel-card {
+    max-width: 450px;
+    text-align: left; /* Alineamos contenido a la izquierda para lista */
+}
+
+/* Cabecera del panel centrada */
+.panel-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    background-color: rgba(106, 27, 154, 0.1); /* Fondo morado muy suave */
+    color: #6a1b9a;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    margin: 0 auto 15px auto;
+}
+
+/* --- GRID DEL MENÚ --- */
+.menu-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espacio entre botones */
+}
+
+/* --- TARJETAS DE MENÚ (BOTONES) --- */
+.menu-item {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #333;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+/* Icono Izquierdo */
+.menu-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #f4f6f9;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #6a1b9a;
+    font-size: 18px;
+    margin-right: 15px;
+    transition: background-color 0.3s;
+}
+
+/* Texto del botón */
+.menu-text {
+    flex-grow: 1;
+}
+
+.menu-text h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.menu-text p {
+    font-size: 12px;
+    color: #888;
+    margin: 0;
+}
+
+/* Flechita derecha */
+.arrow {
+    color: #ccc;
+    font-size: 12px;
+    transition: transform 0.3s;
+}
+
+/* --- EFECTOS HOVER (AL PASAR EL MOUSE) --- */
+.menu-item:hover {
+    border-color: #6a1b9a;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(106, 27, 154, 0.1);
+}
+
+.menu-item:hover .menu-icon {
+    background-color: #6a1b9a;
+    color: white;
+}
+
+.menu-item:hover .arrow {
+    color: #6a1b9a;
+    transform: translateX(3px); /* La flecha se mueve un poco */
+}
+
+/* --- ESTILO ESPECIAL PARA "CERRAR SESIÓN" --- */
+.menu-item.logout {
+    margin-top: 10px;
+    border-color: transparent;
+    background-color: #fafafa;
+}
+
+.menu-item.logout .menu-icon {
+    color: #e53935; /* Rojo */
+    background-color: rgba(229, 57, 53, 0.1);
+}
+
+.menu-item.logout:hover {
+    background-color: #ffebee;
+    border-color: #e53935;
+}
+
+/* --- CONFIGURACIÓN GLOBAL --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f6f9; /* Fondo gris muy suave para descansar la vista */
+    color: #333;
+}
+
+/* --- NAVBAR (Barra Superior) --- */
+.navbar {
+    background-color: white;
+    padding: 15px 5%; /* 5% de margen a los lados */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-brand {
+    font-weight: 700;
+    font-size: 20px;
+    color: #333;
+}
+
+.nav-brand .highlight {
+    color: #6a1b9a;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #666;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #6a1b9a; /* Color activo */
+}
+
+.nav-links a.active {
+    font-weight: 700;
+}
+
+.logout-icon {
+    color: #e53935 !important; /* Icono rojo */
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+.main-container {
+    max-width: 900px;
+    margin: 30px auto; /* Centrado horizontal */
+    padding: 0 20px;
+}
+
+/* --- TARJETA DE PERFIL --- */
+.profile-card {
+    background-color: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Avatar circular con letras */
+.avatar {
+    /* Ancho y alto fijos */
+    width: 80px;
+    height: 80px;
+    /* --- ESTO ES LO NUEVO: Evita que se deforme --- */
+    min-width: 80px;
+    min-height: 80px;
+    /* ------------------------------------------- */
+    background: linear-gradient(135deg, #6a1b9a, #8e24aa);
+    color: white;
+    border-radius: 50%; /* Esto hace que sea un círculo perfecto */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: 600;
+    border: 3px solid #f3e5f5; /* Borde suave */
+}
+
+.profile-info h1 {
+    font-size: 24px;
+    color: #4a148c;
+    margin-bottom: 5px;
+}
+
+.profile-info .role {
+    color: #666;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+/* Etiquetas (Tags) de habilidades */
+.tags-container {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.skill-tag {
+    background-color: #f3e5f5; /* Fondo lila muy claro */
+    color: #6a1b9a;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Botón flotante de editar (opcional) */
+.btn-edit {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: #999;
+    cursor: pointer;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+.btn-edit:hover { color: #6a1b9a; }
+
+/* --- SECCIÓN DE SERVICIOS --- */
+.services-section h3 {
+    color: #4a148c;
+    font-size: 18px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Botón de "Agregar Nuevo" */
+.btn-add {
+    background-color: #6a1b9a;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.3s, transform 0.2s;
+    box-shadow: 0 4px 10px rgba(106, 27, 154, 0.2);
+}
+
+.btn-add:hover {
+    background-color: #4a148c;
+    transform: translateY(-2px);
+}
+
+/* Grid para los servicios (preparado para cuando agregues tarjetas) */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Responsivo automático */
+    gap: 20px;
+}
+
+.card-simple {
+    background-color: white;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.card-simple h4 {
+    color: #4a148c;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.card-simple p {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.card-simple div {
+    font-weight: 600;
+    color: #6a1b9a;
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px;
+    background-color: white;
+    border-radius: 12px;
+    border: 2px dashed #ddd;
+    color: #999;
+}
+
+
+/* --- ESTILOS PARA FORMULARIO DE CREACIÓN --- */
+
+/* Reutilizamos .main-container y .navbar del código anterior */
+
+.create-card {
+    background-color: white;
+    max-width: 700px;
+    margin: 0 auto; /* Centrado */
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+}
+
+.card-header {
+    margin-bottom: 30px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.card-header h2 {
+    color: #6a1b9a;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.card-header p {
+    color: #888;
+    font-size: 14px;
+}
+
+/* --- GRUPOS Y FILAS --- */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* Para poner elementos lado a lado (Grid) */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dos columnas iguales */
+    gap: 20px;
+}
+
+/* En móviles, que se pongan uno abajo del otro */
+@media (max-width: 600px) {
+    .form-row { grid-template-columns: 1fr; }
+}
+
+/* --- INPUTS Y TEXTAREA --- */
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #444;
+    font-weight: 500;
+    font-size: 13px;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #333;
+    transition: all 0.3s ease;
+    background-color: #fafafa;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #6a1b9a;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(106, 27, 154, 0.1);
+}
+
+textarea.form-input {
+    resize: vertical; /* Permite estirar solo hacia abajo */
+    min-height: 100px;
+}
+
+/* --- ESTILO ESPECIAL PARA EL SELECT --- */
+.select-wrapper {
+    position: relative;
+}
+/* Icono decorativo para el select */
+.select-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+    pointer-events: none; /* Para que el click pase a través del icono */
+    font-size: 12px;
+}
+select.form-input {
+    appearance: none; /* Quita la flecha fea por defecto del navegador */
+    cursor: pointer;
+}
+
+/* --- BOTONES DE ACCIÓN --- */
+.form-actions {
+    display: flex;
+    justify-content: flex-end; /* Alineados a la derecha */
+    gap: 15px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.btn-submit {
+    background-color: #6a1b9a;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #4a148c;
+    box-shadow: 0 5px 15px rgba(106, 27, 154, 0.2);
+}
+
+.btn-cancel {
+    background-color: transparent;
+    color: #666;
+    border: 1px solid #ddd;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none; /* Quita el subrayado del link */
+    font-weight: 500;
+    font-size: 14px;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+}
+
+.btn-cancel:hover {
+    background-color: #f5f5f5;
+    color: #333;
+    border-color: #ccc;
+}

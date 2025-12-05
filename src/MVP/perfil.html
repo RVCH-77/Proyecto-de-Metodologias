@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Perfil - SkillConnect U</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="/style.css">
+    <script src="/Rutas/usuarioRouter.js" defer></script>
+    <script src="/MVVM/perfil.js" defer></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">SkillConnect <span class="highlight">U</span></div>
+        <div class="nav-links">
+            <a href="inicio_proveedor.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="perfil.html" class="active">Mi Perfil</a> <a href="#" class="logout-icon"><i class="fa-solid fa-right-from-bracket"></i></a>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        
+        <div class="profile-card">
+            <div class="profile-header">
+                <div id="avatar" class="avatar"> </div>
+                <div class="profile-info">
+                    <h1 id="user-name"></h1>
+                    <p id="email" class="role"></p>
+                    <p id="bio" class="role"></p>
+                    <div class="tags-container">
+                        <span id="skills" class="skill-tag" style="display:none"></span>
+                        </div>
+                </div>
+                <button class="btn-edit"><i class="fa-solid fa-pen"></i></button>
+            </div>
+        </div>
+
+        <div class="services-section">
+            <div class="section-header">
+                <h3 id="services-title">Mis Servicios Activos</h3>
+                <a href="/MVP/crear_servicio.html" class="btn-add">
+                    <i class="fa-solid fa-plus"></i> Nuevo Servicio
+                </a>
+            </div>
+
+            <div id="services" class="services-grid"></div>
+            <p id="services-msg" class="error-msg"></p>
+
+            <div class="section-header">
+                <h3>Editar biografía</h3>
+            </div>
+            <div class="create-card">
+                <div class="form-group">
+                    <label for="bio-input">Biografía</label>
+                    <textarea id="bio-input" class="form-input" rows="3"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button id="bio-save" type="button" class="btn-submit">Guardar</button>
+                </div>
+                <p id="bio-msg" class="error-msg"></p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Servicio - SkillConnect U</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="/style.css">
+    <script src="/Rutas/usuarioRouter.js" defer></script>
+    <script src="/MVVM/crear_servicio.js" defer></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">SkillConnect <span class="highlight">U</span></div>
+        <div class="nav-links">
+            <a href="inicio_proveedor.html">Inicio</a>
+            <a href="perfil.html">Mi Perfil</a>
+            <a href="#" class="active"><i class="fa-solid fa-plus"></i> Publicar</a>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        
+        <div class="create-card">
+            <div class="card-header">
+                <h2>Publicar Nuevo Servicio</h2>
+                <p>Completa la información para ofrecer tus habilidades</p>
+            </div>
+
+            <form>
+                <div class="form-group">
+                    <label for="titulo">Título del Servicio</label>
+                    <input type="text" id="titulo" class="form-input" placeholder="Ej. Asesoría de Cálculo Integral">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="categoria">Categoría</label>
+                        <div class="select-wrapper">
+                            <select id="categoria" class="form-input">
+                                <option value="" disabled selected>Selecciona una...</option>
+                                <option>Programación</option>
+                                <option>Diseño Gráfico</option>
+                                <option>Idiomas</option>
+                                <option>Matemáticas</option>
+                                <option>Asesoría Legal</option>
+                            </select>
+                            <i class="fa-solid fa-chevron-down select-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="precio">Precio ($ MXN)</label>
+                        <input type="number" id="precio" class="form-input" placeholder="0.00" min="0">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="desc">Descripción Detallada</label>
+                    <textarea id="desc" class="form-input" rows="5" placeholder="Describe qué incluye tu servicio, horarios disponibles, etc."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <a href="inicio_proveedor.html" class="btn-cancel">Cancelar</a>
+                    <button type="submit" class="btn-submit">Publicar Servicio</button>
+                </div>
+            </form>
+        </div>
+
+    </div>
+
+</body>
+</html>
